@@ -5,6 +5,34 @@ import kotlin.math.max
 fun main() {
     val input = Scanner(System.`in`)
 
+    //113
+
+    /*
+    //112
+    val n = input.nextInt()
+    val a = IntArray(n) { input.nextInt() }
+
+    a.sort()
+
+    for (x in a) print("$x ")
+    */
+    /*
+    //112
+    val n = input.nextInt()
+    val a = IntArray(n){ input.nextInt() }
+
+    for (i in 0 until n){
+        for (j in 0 until n - 1){
+            if (a[j] > a[j + 1]){
+                val t = a[j]
+                a[j] = a[j + 1]
+                a[j + 1] = t
+            }
+        }
+    }
+    for (x in a) print("$x ")
+    */
+    //////////////90nin izi ListM.kt faylnda bar//////////////
     /*
     //90
     val n = input.nextInt()

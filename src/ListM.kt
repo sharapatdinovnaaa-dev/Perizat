@@ -3,7 +3,129 @@ import java.util.Scanner
 fun main() {
     val input = Scanner(System.`in`)
 
+    /*
+    //111
+    val n = input.nextInt()
+    val mList = mutableListOf<Int>()
 
+    repeat(n) {
+        mList.add(input.nextInt())
+    }
+    val ans = mutableListOf<Int>()
+
+    for (x in mList) ans.add(x)
+
+    for (i in mList) {
+        if (i % 2 == 1) ans.add(i)
+    }
+
+    println(ans.size)
+    println(ans.joinToString())
+    */
+    /*
+    //110
+    val n = input.nextInt()
+    val mList = mutableListOf<Int>()
+
+    repeat(n){
+        mList.add(input.nextInt())
+    }
+    val ans = mutableListOf<Int>()
+
+    for (i in mList){
+        if (i % 2 == 0) ans.add(i)
+    }
+
+    println(ans.joinToString())
+    */
+    /*
+    //109
+    val n = input.nextInt()
+    val mList = mutableListOf<Int>()
+
+    repeat(n){
+        mList.add(input.nextInt())
+    }
+    val ans = mutableListOf<Int>()
+
+    for (i in mList){
+        ans.add(i)
+        if (i < 0) ans.add(0)
+    }
+
+    println(ans.joinToString())
+    */
+    /*
+    //108
+    val n = input.nextInt()
+    val mList = mutableListOf<Int>()
+
+    repeat(n){
+        mList.add(input.nextInt())
+    }
+    val ans = mutableListOf<Int>()
+
+    for (i in mList){
+        if (i > 0) ans.add(0)
+        ans.add(i)
+    }
+
+    println(ans.joinToString())
+    */
+    /*
+    //107
+    val n = input.nextInt()
+    val mList = mutableListOf<Int>()
+
+    repeat(n){
+        mList.add(input.nextInt())
+    }
+    val ans = mutableListOf<Int>()
+
+    for (x in mList) ans.add(x)
+
+    for (i in 1 ..< mList.size step 2){
+        ans.add(mList[i])
+    }
+
+    println(ans.size)
+    println(ans.joinToString())
+    */
+    /*
+    //106
+    val n = input.nextInt()
+    val mList = mutableListOf<Int>()
+
+    repeat(n){
+        mList.add(input.nextInt())
+    }
+    val ans = mutableListOf<Int>()
+
+    for (i in 0 ..< mList.size step 2){
+        ans.add(mList[i])
+    }
+
+    println(ans.size)
+    println(ans.joinToString())
+    */
+    /*
+    //105
+    val n = input.nextInt()
+    val mList = mutableListOf<Int>()
+
+    repeat(n){
+        mList.add(input.nextInt())
+    }
+    val k = input.nextInt()
+    val m = input.nextInt()
+
+    repeat(m) {
+        mList.add(k + 1, 0)
+    }
+
+    println(mList.joinToString())
+    */
+    /*
     //104
     val n = input.nextInt()
     val mList = mutableListOf<Int>()
@@ -14,12 +136,12 @@ fun main() {
     val k = input.nextInt()
     val m = input.nextInt()
 
-
-
-    mList.add(k, m)
+    repeat(m) {
+        mList.add(k, 0)
+    }
 
     println(mList.joinToString())
-
+    */
     /*
     //103
     val n = input.nextInt()
